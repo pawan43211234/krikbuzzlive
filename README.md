@@ -1,4 +1,4 @@
-# Krikbuzz Live 🏏
+# Krikbuzz Live  🏏
 
 **Krikbuzz Live** is a web-based cricket match centre built with React, Vite, Node.js, Express, Socket.IO and Supabase.
 
